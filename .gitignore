@@ -1,0 +1,27 @@
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/raw/
+*.csv.zip
+*.xlsx
+*.parquet
+
+# Envs
+.env
+.venv/
+*.env
+*.yml
+
+# Models
+models/
+*.pkl
+*.joblib
